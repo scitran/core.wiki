@@ -1,6 +1,6 @@
-This page describes the SciTran data model as exposed by the API.
+This page contains a **proposal** for a streamlined and generalized SciTran data model as delivered by the RESTful API.
 
-Fields marked with † are omitted from list requests, such as ```/projects```, but included in detail requests, such as ```/projects/123```.
+The API generally exposes two types of [[endpoints|Endpoints]]: lists and details. Fields marked with † are omitted from list requests, such as ```/projects```, but included in detail requests, such as ```/projects/123```.
 
 
 ### Group
