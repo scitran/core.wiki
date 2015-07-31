@@ -125,8 +125,8 @@ filetype        | string            | internal file type
 *filename*      | string            | name of file
 *filesize*      | int               | size of file
 *hash*          | string            | hash of file
-modality        | string            | instrument type
-*datatypes*     | [string, …]       | array of strings
+modality        | string            | instrument type (ex 'MRI')
+*datatypes*     | [string, …]       | array of strings (ex 'DICOM')
 unprocessed     | boolean           | false if file has not been processed
 *tags*          | [string, …]       | array of application-specific tags
 *metadata†*     | object            | application-specific information
