@@ -2,30 +2,32 @@ This page contains a **proposal** for a streamlined and generalized SciTran data
 
 - Fields marked with † are only returned by *[[detail endpoints|Endpoints]]*, such as ```/projects/123```, but suppressed by *[[list endpoints|Endpoints]]* for efficiency, such as ```/projects```.
 - Only *italicized* fields are guaranteed to be returned by all requests.
-- Timestamps are in epoch-seconds
+- Timestamps are in [ISO 8601 format](http://tools.ietf.org/html/rfc3339)
 
 ### Group
 
 Field           | Type              | Description
 --------------- | ----------------- | -----------
 *_id*           | string            | database ID
+*created*       | timestamp         | creation time (automatically set)
+*modified*      | timestamp         | modification time (automatically updated)
 name            | string            | group name
 *roles*         | [Permission, …]   | array of user roles
-*created*       | timestamp         | creation time (automatically set)
-*modified*      | timestamp         | modification time (automatically update)
+
 
 ### User
+
 Field           | Type              | Description
 --------------- | ----------------- | -----------
 *_id*           | string            | database ID
+*created*       | timestamp         | creation time (automatically set)
+*modified*      | timestamp         | modification time (automatically updated)
 firstname       | string            | first name
 lastname        | string            | last name
 email           | email             | email address
 avatar          | URL               | avatar image URL
 wheel           | boolean           | user can become superuser
 root            | boolean           | user is superuser
-*created*       | timestamp         | creation time (automatically set)
-*modified*      | timestamp         | modification time (automatically update)
 
 
 ### Permission (subdocument only)
@@ -43,7 +45,7 @@ Field           | Type              | Description
 --------------- | ----------------- | -----------
 *_id*           | string            | database ID
 *created*       | timestamp         | creation time (automatically set)
-*modified*      | timestamp         | modification time (automatically update)
+*modified*      | timestamp         | modification time (automatically updated)
 *notes*         | [Note, …]         | array of Note objects
 *files*         | [File, …]         | array of File objects
 *analyses*      | [Analysis, …]     | array of Analysis objects
@@ -75,7 +77,7 @@ timezone        | string            | data capture time zone
 *subject*       | Subject           | subject information
 
 
-### Subject
+### Subject (subdocument only)
 
 Field           | Type              | Description
 --------------- | ----------------- | -----------
@@ -97,7 +99,7 @@ Field           | Type              | Description
 *session*       | string            | database ID of parent session
 *collections*†  | [string, …]       | array of collection IDs
 uid             | string            | data-derived unique ID
-instrument      | string            | instrument type of primary data
+instrument      | string            | instrument type of primary data (e.g., MRI)
 timestamp       | string            | data capture time
 timezone        | string            | data capture time zone
 
@@ -113,9 +115,10 @@ Field           | Type              | Description
 
 Field           | Type              | Description
 --------------- | ----------------- | -----------
-*user*          | string            | user ID of note writer
+*_id*           | string            | database ID
 *created*       | timestamp         | creation time (automatically set)
-*modified*      | timestamp         | modification time (automatically update)
+*modified*      | timestamp         | modification time (automatically updated)
+*user*          | string            | user ID of note writer
 *text*          | string            | note text
 
 
@@ -123,17 +126,16 @@ Field           | Type              | Description
 
 Field           | Type              | Description
 --------------- | ----------------- | -----------
-*mimetype*      | string            | MIME type
-filetype        | string            | internal file type
-*filename*      | string            | name of file
-*filesize*      | int               | size of file
+*name*          | string            | name of file
+*created*       | timestamp         | creation time (automatically set)
+*modified*      | timestamp         | modification time (automatically updated)
+type            | string            | type of file (e.g., image, PDF, montage)
+*size*          | int               | size of file
 *hash*          | string            | hash of file
-modality        | string            | instrument type (ex 'MRI')
-unprocessed     | boolean           | false if file has not been processed
+instrument      | string            | instrument type (e.g., MRI)
+unprocessed     | boolean           | true if file has not been processed
 *tags*          | [string, …]       | array of application-specific tags
 *metadata†*     | object            | application-specific information
-*created*       | timestamp         | creation time (automatically set)
-*modified*      | timestamp         | modification time (automatically update)
 
 
 ### Analysis (currently undefined)
@@ -145,10 +147,9 @@ Field           | Type              | Description
 *metadata*†     | object            | application-specific information
 
 
-Migration steps (currently incomplete)
+#### Migration steps (currently incomplete)
 
 * All documents missing "created" or "modified" fields will be given them, set to epoch
-* Remove notes.creation, update notes.created and notes.modified accordingly
+* Remove notes.timestamp, update notes.created and notes.modified accordingly
 * Each file "datatypes" array will be combined with its "tags" array
 * Delete file.datatypes field
-* Change timestamp formatting calls
