@@ -100,6 +100,7 @@ Field           | Type              | Description
 *collections*†  | [string, …]       | array of collection IDs
 uid             | string            | data-derived unique ID
 instrument      | string            | instrument type of primary data (e.g., MRI)
+measurement     | string            | type of primary measurement
 timestamp       | string            | data capture time
 timezone        | string            | data capture time zone
 
@@ -133,6 +134,7 @@ type            | string            | type of file (e.g., image, PDF, montage)
 *size*          | int               | size of file
 *hash*          | string            | hash of file
 instrument      | string            | instrument type (e.g., MRI)
+*measurements*  | [string, …]       | types of measurements
 unprocessed     | boolean           | true if file has not been processed
 *tags*          | [string, …]       | array of application-specific tags
 *metadata†*     | object            | application-specific information
