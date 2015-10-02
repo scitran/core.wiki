@@ -46,6 +46,8 @@ Field           | Type              | Description
 *_id*           | string            | database ID
 *created*       | timestamp         | creation time (automatically set)
 *modified*      | timestamp         | modification time (automatically updated)
+*views*         | integer           | number of views (automatically updated)
+*downloads*     | integer           | number of downloads (automatically updated)
 *notes*         | [Note, …]         | array of Note objects
 *files*         | [File, …]         | array of File objects
 *analyses*      | [Analysis, …]     | array of Analysis objects
