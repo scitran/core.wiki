@@ -26,8 +26,18 @@ firstname       | string            | first name
 lastname        | string            | last name
 email           | email             | email address
 avatar          | URL               | avatar image URL
+avatars         | object            | map of available avatars
 wheel           | boolean           | user can become superuser
 root            | boolean           | user is superuser
+
+
+### Avatars (subdocument only)
+
+Field           | Type              | Description
+--------------- | ----------------- | -----------
+provider        | URL               | OAuth provider avatar URL (automatically set)
+gravatar        | URL               | Gravatar URL (automatically set)
+custom          | URL               | user-defined avatar URL
 
 
 ### Permission (subdocument only)
