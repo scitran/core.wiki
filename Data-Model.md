@@ -27,8 +27,7 @@ lastname        | string            | last name
 email           | email             | email address
 avatar          | URL               | avatar image URL
 avatars         | object            | map of available avatars
-wheel           | boolean           | user can become superuser
-root            | boolean           | user is superuser
+root            | boolean           | super admin flag
 
 
 ### Avatars (subdocument only)
