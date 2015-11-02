@@ -59,7 +59,7 @@ Field           | Type              | Description
 *downloads*     | integer           | number of downloads (automatically updated)
 *notes*         | [Note, …]         | array of Note objects
 *files*         | [File, …]         | array of File objects
-*analyses*      | [Analysis, …]     | array of Analysis objects
+*analyses*†     | [Analysis, …]     | array of Analysis objects
 *permissions*‡  | [Permission, …]   | array of Permission objects
 public          | boolean           | indicates whether or not container is public
 label           | string            | application-specific label
