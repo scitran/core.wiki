@@ -1,8 +1,24 @@
-This page contains a **proposal** for a streamlined and generalized SciTran data model as delivered by the RESTful API.
+This is a description of the SciTran data model, as delivered by the SciTran API, as well as an overview of the data hierarchy.
 
+
+## Data Hierarchy
+
+![Alt text](http://g.gravizo.com/g?
+  digraph g {
+    rankdir=RL;
+    Acquisition -> Session -> Project -> Group [weight=2];
+    Session -> Group;
+    Group -> User [label=roles];
+    Project -> User [label=permissions];
+  }
+)
+
+
+## Data Model
 - Fields marked with † are only returned by *[[detail endpoints|Endpoints]]*, such as ```/projects/123```, but suppressed by *[[list endpoints|Endpoints]]* for efficiency, such as ```/projects```.
 - Only *italicized* fields are guaranteed to be returned by all requests.
 - Timestamps are in [ISO 8601 format](http://tools.ietf.org/html/rfc3339)
+
 
 ### Group
 
