@@ -175,11 +175,3 @@ Field           | Type              | Description
 …               |                   |
 *tags*          | [string, …]       | array of application-specific tags
 *metadata*†     | object            | application-specific information
-
-
-#### Migration steps (currently incomplete)
-
-* All documents missing "created" or "modified" fields will be given them, set to epoch
-* Remove notes.timestamp, update notes.created and notes.modified accordingly
-* Each file "datatypes" array will be combined with its "tags" array
-* Delete file.datatypes field
