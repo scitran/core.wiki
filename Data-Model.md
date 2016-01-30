@@ -158,7 +158,7 @@ Field           | Type              | Description
 *name*          | string            | name of file
 *created*       | timestamp         | creation time (automatically set)
 *modified*      | timestamp         | modification time (automatically updated)
-type            | string            | type of file (e.g., image, PDF, montage)
+type            | string            | type of file (e.g., dicom, nifti, image, PDF, ...)
 *size*          | int               | size of file
 *hash*          | string            | hash of file
 instrument      | string            | instrument type (e.g., MRI)
