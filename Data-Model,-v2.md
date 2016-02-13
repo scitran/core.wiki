@@ -162,7 +162,7 @@ type            | string                | type of file (e.g., dicom, image, docu
 modality        | string                | instrument type (e.g., MR, CT, …)
 *measurements*  | [string, …]           | types of measurements
 primary         | boolean               | indicates container's primary file
-origin          | File Origin           | file origin object
+*origin*        | File Origin           | file origin object
 *tags*          | [string, …]           | array of application-specific tags
 *metadata†*     | object                | application-specific information
 
@@ -171,9 +171,16 @@ origin          | File Origin           | file origin object
 
 Field           | Type                  | Description
 --------------- | --------------------- | -----------
-type            | modality\|user\|gear  | type of file origin
-timestamp       | string                | data capture time
-info            | string                | modality, user, or gear name
+type            | device\|user\|job     | type of file origin
+id              | string                | database ID of device, user, or job
+
+
+### Device
+
+Field           | Type                  | Description
+--------------- | --------------------- | -----------
+*_id*           | string                | database ID
+name            | string                | device name
 
 
 ### Analysis (currently undefined)
