@@ -80,7 +80,7 @@ Field           | Type                  | Description
 public          | boolean               | indicates whether or not container is public
 label           | string                | application-specific label
 *tags*          | [string, …]           | array of application-specific tags
-*metadata*†     | object                | application-specific information
+*info†*         | object                | application-specific information
 
 ‡ Only the permission of the requesting user is included for list requests and also for detail requests, if the current user does not have admin permissions.
 
@@ -117,7 +117,7 @@ sex             | male\|female          | sex
 age             | int                   | age at time of session in seconds
 code            | string                | subject code
 *tags*          | [string, …]           | array of application-specific tags
-*metadata*†     | object                | application-specific sub-document
+*info†*         | object                | application-specific information
 
 
 ### Acquisition (extends Container)
@@ -161,10 +161,9 @@ type            | string                | type of file (e.g., dicom, image, docu
 *hash*          | string                | hash of file
 modality        | string                | instrument type (e.g., MR, CT, …)
 *measurements*  | [string, …]           | types of measurements
-primary         | boolean               | indicates container's primary file
 *origin*        | File Origin           | file origin object
 *tags*          | [string, …]           | array of application-specific tags
-*metadata†*     | object                | application-specific information
+*info†*         | object                | application-specific information
 
 
 ### File Origin (subdocument only)
@@ -189,4 +188,4 @@ Field           | Type                  | Description
 --------------- | --------------------- | -----------
 …               |                       |
 *tags*          | [string, …]           | array of application-specific tags
-*metadata*†     | object                | application-specific information
+*info†*         | object                | application-specific information
