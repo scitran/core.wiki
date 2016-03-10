@@ -179,7 +179,9 @@ id              | string                | database ID of device, user, or job
 Field           | Type                  | Description
 --------------- | --------------------- | -----------
 *_id*           | string                | database ID
-name            | string                | device name
+label           | string                | device name
+model           | string                | vendor and model info
+location        | string                | physical location
 
 
 ### Analysis (currently undefined)
