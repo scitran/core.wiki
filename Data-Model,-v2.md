@@ -78,6 +78,7 @@ Field           | Type                  | Description
 *analyses*†     | [Analysis, …]         | array of Analysis objects
 *permissions*‡  | [Permission, …]       | array of Permission objects
 public          | boolean               | indicates whether or not container is public
+archived        | boolean               | indicates whether or not container is archived
 label           | string                | application-specific label
 *tags*          | [string, …]           | array of application-specific tags
 *info†*         | object                | application-specific information
