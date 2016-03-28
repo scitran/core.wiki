@@ -100,7 +100,7 @@ Field           | Type                  | Description
 *group*         | string                | database ID of parent project owner
 *project*       | string                | database ID of parent project
 uid             | string                | data-derived unique ID
-timestamp       | string                | earliest data acquisition time
+timestamp       | timestamp             | earliest data acquisition time
 timezone        | string                | earliest data acquisition time zone
 *subject*       | Subject               | subject information
 operator        | string                | operator name or ID
@@ -128,7 +128,7 @@ Field           | Type                  | Description
 *session*       | string                | database ID of parent session
 *collections*†  | [string, …]           | array of collection IDs
 uid             | string                | data-derived unique ID
-timestamp       | string                | data acquisition time
+timestamp       | timestamp             | data acquisition time
 timezone        | string                | data acquisition time zone
 
 
