@@ -173,7 +173,7 @@ Field           | Type                  | Description
 --------------- | --------------------- | -----------
 type            | device\|user\|job     | type of file origin
 id              | string                | database ID of joined name and method
-name            | string                | name of file origin
+name            | string                | name of device\|user\|job
 method          | string                | method of file origin
 
 
