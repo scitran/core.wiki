@@ -172,7 +172,9 @@ modality        | string                | instrument type (e.g., MR, CT, …)
 Field           | Type                  | Description
 --------------- | --------------------- | -----------
 type            | device\|user\|job     | type of file origin
-id              | string                | database ID of device, user, or job
+id              | string                | database ID of joined name and method
+name            | string                | name of file origin
+method          | string                | method of file origin
 
 
 ### Device
