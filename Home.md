@@ -10,12 +10,12 @@ In addition, the [Stanford Center for Reproducible Research](http://reproducibil
 
 Of particular interest to users, the scitran client repository implements a command line interface to allow users to interact with the scitran database from their own computers.  Specifically, the Wandell lab at Stanford has added features to enable users to perform the following functions
 
-* obtain authorization to read/write from a Flywheel database
-* search the database for files
-* download the files for processing
+* securely obtain an authorization token to read/write from a scitran database
+* search the database for collections of files
+* download the files for processing, including by reproducible docker containers
 * put the results into the database
-* put a description of the analysis into the database.  
+* store a description of the analysis into the database 
 
 These functions can be run from anywhere on the Internet. In this way, a user can process data stored in a scitran database using their own computational resources.  The results and precise specification of the analysis can then be placed in the database.
 
-The Wandell lab gratefully acknowledge the [Simons Foundation](https://www.simonsfoundation.org/) and particularly the [Simons Foundation Autism Research Initiative](https://sfari.org/) for their support of the [Project on Scientific Transparency] (http://post.stanford.edu).  The code in this repository and the api functionality are being developed by Michael Perry, Renzo Frigato, Gunnar Schaefer, and Brian Wandell.
+The Wandell lab gratefully acknowledge the [Simons Foundation](https://www.simonsfoundation.org/) and particularly the [Simons Foundation Autism Research Initiative](https://sfari.org/) for their support of the [Project on Scientific Transparency] (http://post.stanford.edu).  
