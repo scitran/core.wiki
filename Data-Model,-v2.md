@@ -185,20 +185,3 @@ Field           | Type                  | Description
 label           | string                | device name
 model           | string                | vendor and model info
 location        | string                | physical location
-
-
-### Analysis
-
-Field           | Type                  | Description
---------------- | --------------------- | -----------
-*label*         | string                | analysis name
-*description*   | string                | analysis description
-*user*          | string                | user id of the submitter (automatically set)
-*timestamp*     | timestamp             | time of insertion (automatically set)
-*version*       | string                | version id
-*job*           | string                | identifier of the job that generated the analysis
-*notes*         | [Note, …]             | array of Note objects
-*tags*          | [string, …]           | array of application-specific tags
-*inputs*        | [File, …]             | array with the analysis file inputs
-*outputs*       | [File, …]             | array with the analysis file outputs
-*info†*         | object                | application-specific information
