@@ -133,6 +133,17 @@ timestamp       | timestamp             | data acquisition time
 timezone        | string                | data acquisition time zone
 
 
+### Analysis (extends Container)
+
+Field           | Type                  | Description
+--------------- | --------------------- | -----------
+*description*   | string                | analysis description
+*user*          | string                | user id of the submitter (automatically set)
+*timestamp*     | timestamp             | time of insertion (automatically set)
+version         | string                | version id
+job             | string                | identifier of the job that generated the analysis
+
+
 ### Collection (extends Container)
 
 Field           | Type                  | Description
