@@ -40,11 +40,13 @@ Field           | Type                  | Description
 *modified*      | timestamp             | modification time (automatically updated)
 firstname       | string                | first name
 lastname        | string                | last name
-email           | email                 | email address
+*email*         | email                 | email address
 avatar          | URL                   | avatar image URL
 avatars         | object                | map of available avatars
 root            | boolean               | super admin flag
+key‡            | string                | API key
 
+‡ Only returned by the endpoint `users/self`
 
 ### Avatars (subdocument only)
 
@@ -71,15 +73,13 @@ Field           | Type                  | Description
 *_id*           | string                | database ID
 *created*       | timestamp             | creation time (automatically set)
 *modified*      | timestamp             | modification time (automatically updated)
-*views*         | integer               | number of views (automatically updated)
-*downloads*     | integer               | number of downloads (automatically updated)
 *notes*         | [Note, …]             | array of Note objects
 *files*         | [File, …]             | array of File objects
-*analyses*†     | [Analysis, …]         | array of Analysis objects
+analyses†       | [Analysis, …]         | array of Analysis objects
 *permissions*‡  | [Permission, …]       | array of Permission objects
 public          | boolean               | indicates whether or not container is public
 archived        | boolean               | indicates whether or not container is archived
-label           | string                | application-specific label
+*label*         | string                | application-specific label
 *tags*          | [string, …]           | array of application-specific tags
 *info†*         | object                | application-specific information
 
@@ -108,17 +108,18 @@ operator        | string                | operator name or ID
 
 ### Subject (subdocument only)
 
-Field           | Type                  | Description
---------------- | --------------------- | -----------
-firstname       | string                | first name
-lastname        | string                | last name
-firstname_hash  | string                | hash of first name
-lastname_hash   | string                | hash of last name
-sex             | male\|female          | sex
-age             | int                   | age at time of session in seconds
-code            | string                | subject code
-*tags*          | [string, …]           | array of application-specific tags
-*info†*         | object                | application-specific information
+Field            | Type                  | Description
+---------------- | --------------------- | -----------
+*_id*            | string                | database ID
+firstname†       | string                | first name
+lastname†        | string                | last name
+firstname_hash†  | string                | hash of first name
+lastname_hash†   | string                | hash of last name
+sex              | male\|female          | sex
+age              | int                   | age at time of session in seconds
+code             | string                | subject code
+*tags*           | [string, …]           | array of application-specific tags
+*info†*          | object                | application-specific information
 
 
 ### Acquisition (extends Container)
