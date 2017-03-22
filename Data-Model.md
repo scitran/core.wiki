@@ -3,7 +3,8 @@ This is a description of the SciTran data model, as delivered by the SciTran API
 
 ## Data Hierarchy
 
-![Alt text](http://g.gravizo.com/g?
+<!--
+![Data Hierarchy](http://g.gravizo.com/g?
   digraph g {
     rankdir=RL;
     Acquisition -> Session -> Project -> Group [weight=2];
@@ -12,6 +13,9 @@ This is a description of the SciTran data model, as delivered by the SciTran API
     Project -> User [label=permissions];
   }
 )
+-->
+
+![Data Hierarchy](http://g.gravizo.com/g?digraph%20g%20{rankdir=RL;%20Acquisition%20->%20Session%20->%20Project%20->%20Group%20[weight=2];%20Session%20->%20Group;%20Group%20->%20User%20[label=roles];%20Project%20->%20User%20[label=permissions];})
 
 
 ## Data Model
