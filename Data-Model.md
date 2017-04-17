@@ -109,7 +109,6 @@ uid             | string                | data-derived unique ID
 timestamp       | timestamp             | earliest data acquisition time
 timezone        | string                | earliest data acquisition time zone
 *subject*       | Subject               | subject information
-operator        | string                | operator name or ID
 
 
 ### Subject (subdocument only)
