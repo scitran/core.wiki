@@ -120,7 +120,9 @@ firstname†       | string                | first name
 lastname†        | string                | last name
 firstname_hash†  | string                | hash of first name
 lastname_hash†   | string                | hash of last name
-sex              | male\|female          | sex
+sex              | string                | sex (one of female\|male\|other\|unknown)
+race             | string                | race (one of American Indian or Alaska Native\|Asian\|Native Hawaiian or Other Pacific Islander\|Black or African American\|White\|More Than One Race\|Unknown or Not Reported)
+ethnicity        | string                | ethnicity (one of Not Hispanic or Latino\|Hispanic or Latino\|Unknown or Not Reported)
 age              | int                   | age at time of session in seconds
 code             | string                | subject code
 *info†*          | object                | application-specific information
