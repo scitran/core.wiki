@@ -33,6 +33,7 @@ Field           | Type                  | Description
 *modified*      | timestamp             | modification time (automatically updated)
 name            | string                | group name
 *roles*         | [Permission, …]       | array of user roles
+*tags*          | [string, …]           | array of application-specific tags
 
 
 ### User
