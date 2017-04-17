@@ -95,6 +95,7 @@ archived        | boolean               | indicates whether or not container is 
 Field           | Type                  | Description
 --------------- | --------------------- | -----------
 *group*         | string                | database ID of project owner
+description     | string                | description of the project
 
 
 ### Session (extends Container)
