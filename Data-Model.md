@@ -123,7 +123,6 @@ lastname_hash†   | string                | hash of last name
 sex              | male\|female          | sex
 age              | int                   | age at time of session in seconds
 code             | string                | subject code
-*tags*           | [string, …]           | array of application-specific tags
 *info†*          | object                | application-specific information
 
 
