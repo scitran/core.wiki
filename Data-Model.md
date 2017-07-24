@@ -31,8 +31,8 @@ Field           | Type                  | Description
 *_id*           | string                | database ID
 *created*       | timestamp             | creation time (automatically set)
 *modified*      | timestamp             | modification time (automatically updated)
-name            | string                | group name
-*roles*         | [Permission, …]       | array of user roles
+label           | string                | group label
+*permissions*   | [Permission, …]       | array of user roles
 *tags*          | [string, …]           | array of application-specific tags
 
 
@@ -68,7 +68,6 @@ Field           | Type                  | Description
 --------------- | --------------------- | -----------
 *uid*           | string                | database ID of permission holder
 *access*        | ro\|rw\|admin         | access level
-site            | string                | permission holder's scitran instance
 
 
 ### Container
